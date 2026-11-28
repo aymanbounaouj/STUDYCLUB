@@ -1,0 +1,37 @@
+# TEMPLATE ONLY. Replace every placeholder; run apachectl -t before an approved reload.
+# Dedicated host; application URL prefix is fixed at /STUDYCLUB.
+<VirtualHost *:80>
+    ServerName clubs.example.invalid
+    Redirect permanent / https://clubs.example.invalid/
+</VirtualHost>
+<VirtualHost *:443>
+    ServerName clubs.example.invalid
+    DocumentRoot /srv/studyclub/empty-public
+    SSLEngine on
+    SSLCertificateFile /etc/studyclub/tls/fullchain.pem
+    SSLCertificateKeyFile /etc/studyclub/tls/private.key
+    SSLProtocol -all +TLSv1.2 +TLSv1.3
+    Alias /STUDYCLUB /srv/studyclub/current
+    RedirectMatch 403 "(?i)^/STUDYCLUB/sessions(?:/|$)"
+    <Directory /srv/studyclub/current>
+        Options -Indexes -Includes -ExecCGI
+        AllowOverride None
+        Require all granted
+        DirectoryIndex index.php
+        RewriteEngine On
+        RewriteRule ^(?:config|includes|locales|storage|scripts|docs|deployment|migrations|tests|sql|vendor|node_modules|test-results|playwright-report|\..*)(?:/|$) - [F,L,NC]
+        <FilesMatch "(?i)\.(?:sql|dump|bak|log|pem|key|p12|pfx|zip|gz|tgz|tar|7z)$">
+            Require all denied
+        </FilesMatch>
+        <FilesMatch "^(?:\..*|AGENTS\.md|README\.md|release-files\.json|composer\.(?:json|lock)|package(?:-lock)?\.json|phpunit\.xml|phpstan\.neon|playwright\.config\.[cm]?js|renovate\.json)$">
+            Require all denied
+        </FilesMatch>
+    </Directory>
+    Header always set Strict-Transport-Security "max-age=31536000"
+    Header always unset X-Powered-By
+    ErrorDocument 403 "Forbidden"
+    LogFormat "%a %t \"%m %U %H\" %>s %b" studyclub_path_only
+    CustomLog /var/log/apache2/studyclub-access.log studyclub_path_only
+    # Configure the host's reviewed PHP 8.2+ handler separately. Do not serve PHP as text.
+    # Session storage and logs must be private, with only required service-account write access.
+</VirtualHost>

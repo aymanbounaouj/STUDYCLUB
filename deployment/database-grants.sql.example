@@ -1,0 +1,17 @@
+-- TEMPLATE ONLY: administrator reviews/replaces names; never execute against existing databases.
+-- Create the account using an out-of-band generated secret, not this file or shell arguments.
+-- Replace institution_db and institution_runtime; bind the account host to the app host.
+-- Fresh Installation Edition runtime privileges. Apply after baseline, 001, 002 and 004.
+-- No global grants, DDL, GRANT OPTION, FILE or administrative privileges.
+GRANT SELECT, INSERT, UPDATE ON institution_db.users TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT, UPDATE ON institution_db.clubs TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT ON institution_db.membres TO 'institution_runtime'@'localhost';
+GRANT UPDATE (ended_at) ON institution_db.membres TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT, UPDATE ON institution_db.evenements TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT ON institution_db.messages TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT, UPDATE ON institution_db.notifications TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT, UPDATE ON institution_db.membership_applications TO 'institution_runtime'@'localhost';
+GRANT SELECT ON institution_db.account_policy_lock TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT ON institution_db.account_audit TO 'institution_runtime'@'localhost';
+GRANT SELECT, INSERT ON institution_db.club_membership_audit TO 'institution_runtime'@'localhost';
+-- Separate migration operator, time-bounded and revoked after approved change.

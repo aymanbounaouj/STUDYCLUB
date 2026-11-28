@@ -1,0 +1,25 @@
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+    Header always unset X-Powered-By
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:\.[^/]*|deployment|config|includes|scripts|sql|migrations|storage|sessions|tests|docs|vendor|node_modules|locales|test-results|playwright-report)(?:/|$) - [F,L,NC]
+</IfModule>
+
+<FilesMatch "^\.env(?:\..*)?$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)\.(?:sql|dump|bak|log|pem|key|p12|pfx|zip|gz|tgz|tar|7z)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(?:release-files\.json|AGENTS\.md|composer\.(?:json|lock)|package(?:-lock)?\.json|phpunit\.xml|phpstan\.neon|playwright\.config\.[cm]?js|renovate\.json)$">
+    Require all denied
+</FilesMatch>
+
+ErrorDocument 403 "Forbidden"

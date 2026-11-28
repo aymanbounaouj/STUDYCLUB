@@ -1,0 +1,18 @@
+parameters:
+    level: 3
+    phpVersion: 80212
+    tmpDir: storage/cache/phpstan
+    bootstrapFiles:
+        - config/accounts.php
+        - config/membership.php
+    dynamicConstantNames:
+        - ACCOUNT_MANAGEMENT_ENABLED
+        - MEMBERSHIP_APPLICATIONS_ENABLED
+    paths:
+        - includes
+        - config
+        - dashboard
+        - index.php
+        - login.php
+        - logout.php
+        - register.php

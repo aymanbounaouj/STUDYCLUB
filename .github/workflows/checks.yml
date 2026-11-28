@@ -1,0 +1,31 @@
+name: Local publication checks
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: "8.2"
+          extensions: pdo_mysql, mbstring, dom, xml, xmlwriter, fileinfo
+          tools: composer:v2
+          coverage: none
+      - run: php scripts/publication-integrity.php --require-transfer-assets
+      - run: composer install --no-interaction --no-plugins --no-scripts --prefer-dist
+      - run: composer lint
+      - run: composer analyse
+      - run: php scripts/translation-coverage.php
+      - name: Run pure tests outside the frozen RC12 archive-inventory assertion
+        run: >-
+          vendor/bin/phpunit --configuration phpunit.xml --do-not-cache-result
+          --filter '^(?:(?!ReleaseInventoryTest::testAllCurrentRuntimeSourcesAndPreparedMigrationsAreAccountedFor).)*$'

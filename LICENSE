@@ -1,0 +1,161 @@
+License scope for this repository
+
+The MIT license below covers the original STUDYCLUB application source,
+project-authored configuration, tests, tooling, and documentation in the
+128 listed paths. For mixed material, this grant covers the original
+first-party portions. Third-party materials retain their own terms.
+
+- .env.example
+- .github/ISSUE_TEMPLATE/bug_report.md
+- .github/PULL_REQUEST_TEMPLATE.md
+- .github/workflows/checks.yml
+- .htaccess
+- AGENTS.md
+- assets/css/style.css
+- assets/js/ui.js
+- CHANGELOG.md
+- CODE_OF_CONDUCT.md
+- composer.json
+- config/accounts.php
+- config/database-dsn.php
+- config/database-target.php
+- config/database.php
+- config/environment.php
+- config/membership.php
+- config/product.php
+- config/security.php
+- CONTRIBUTING.md
+- dashboard/account-new.php
+- dashboard/account.php
+- dashboard/applications.php
+- dashboard/club-edit.php
+- dashboard/club-export.php
+- dashboard/club.php
+- dashboard/clubs.php
+- dashboard/dashboard.php
+- dashboard/evenements.php
+- dashboard/event-edit.php
+- dashboard/event.php
+- dashboard/membres.php
+- dashboard/message.php
+- dashboard/messages.php
+- dashboard/notifications.php
+- dashboard/settings.php
+- dashboard/users.php
+- deployment/apache-vhost.conf.example
+- deployment/database-grants.sql.example
+- deployment/schema.sql
+- docs/ARCHITECTURE.md
+- docs/CASE_STUDY.md
+- docs/GALLERY.md
+- docs/INDEX.md
+- docs/INSTALL.md
+- docs/INTERFACE.md
+- docs/OPERATIONS.md
+- docs/PERMISSIONS_MATRIX.md
+- docs/README.ar.md
+- docs/README.fr.md
+- docs/TESTING.md
+- includes/account-lifecycle.php
+- includes/account-views.php
+- includes/auth.php
+- includes/bootstrap.php
+- includes/club-lifecycle.php
+- includes/csrf.php
+- includes/db.php
+- includes/error-handler.php
+- includes/footer.php
+- includes/header.php
+- includes/i18n.php
+- includes/icon-registry.php
+- includes/icons.php
+- includes/membership.php
+- includes/mutations.php
+- includes/output.php
+- includes/product.php
+- includes/rate-limiter.php
+- includes/recovery-verification.php
+- includes/session.php
+- includes/ui.php
+- includes/validation.php
+- index.php
+- locales/ar.php
+- locales/en.php
+- locales/fr.php
+- login.php
+- logout.php
+- migrations/001_membership_applications.sql
+- migrations/002_account_lifecycle.sql
+- migrations/004_club_membership_lifecycle.sql
+- migrations/005_unique_club_names.sql
+- package.json
+- phpstan.neon
+- phpunit.xml
+- playwright.config.js
+- README.md
+- register.php
+- scripts/club-name-preflight.php
+- scripts/deployment-check.php
+- scripts/license-inventory.php
+- scripts/lint.php
+- scripts/migration-preflight.php
+- scripts/product-health.php
+- scripts/provision-administrator.php
+- scripts/provision-rate-limit-key.php
+- scripts/publication-integrity.php
+- scripts/rate-limit-maintenance.php
+- scripts/release-preflight.php
+- scripts/translation-coverage.php
+- scripts/verify-recovery.php
+- SECURITY.md
+- tests/browser/account-forms.php
+- tests/browser/account-forms.spec.js
+- tests/browser/fixtures.php
+- tests/browser/isolated-fixtures.php
+- tests/ci/router.php
+- tests/product/isolation.php
+- tests/product/test-target.php
+- tests/unit/AccountLifecycleTest.php
+- tests/unit/AccountProvisionTest.php
+- tests/unit/ApplicationRulesTest.php
+- tests/unit/bootstrap.php
+- tests/unit/DatabaseConfigurationTest.php
+- tests/unit/DatabaseTargetBindingTest.php
+- tests/unit/DisposableAccountTest.php
+- tests/unit/EarlyErrorResponseTest.php
+- tests/unit/IconSystemTest.php
+- tests/unit/InstitutionDayTest.php
+- tests/unit/LocaleTest.php
+- tests/unit/NotificationLocaleTest.php
+- tests/unit/PublicationFixtureTargetTest.php
+- tests/unit/RecoveryVerificationTest.php
+- tests/unit/RegistrationValidationTest.php
+- tests/unit/ReleaseInventoryTest.php
+- tests/unit/SessionTransportTest.php
+- THIRD_PARTY_NOTICES.md
+
+Bundled Lucide and Feather assets retain their upstream terms. The original
+STUDYCLUB logo and gallery artwork are outside this MIT grant. Dependency
+lock metadata, generated manifests, and unlisted materials are outside this
+listed scope. See THIRD_PARTY_NOTICES.md for component details.
+
+MIT License
+
+Copyright (c) 2026 Ayman Bounaouj
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
