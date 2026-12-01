@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="132" height="26" viewBox="0 0 132 26" role="img" aria-label="MIT · scoped grant"><rect width="132" height="26" rx="5" fill="#704c28"/><text x="66" y="17" fill="white" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif">MIT · scoped grant</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="24" viewBox="0 0 107 24" role="img" aria-label="MIT · scoped">
+  <title>MIT · scoped</title>
+  <rect x="0.5" y="0.5" width="106" height="23" rx="5" fill="#4a4e60" stroke="#75849a" stroke-opacity=".42"/>
+  <text x="53.5" y="16" fill="#fff" font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">MIT · scoped</text>
+</svg>

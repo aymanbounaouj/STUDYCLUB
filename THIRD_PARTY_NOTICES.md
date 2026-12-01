@@ -14,4 +14,4 @@ PHP and its extensions, Apache, MariaDB, and browsers are independently installe
 
 ## Branding and captures
 
-The original STUDYCLUB logo is included under Ayman Bounaouj's authorization for use in STUDYCLUB. The publication copy preserves the original pixels. The gallery contains genuine captures of synthetic installations. The fixed project badges are project presentation artwork. The logo, captures and badge artwork are outside the [scoped MIT source grant](LICENSE). The live status badge is served by GitHub Actions.
+The original STUDYCLUB logo is included under Ayman Bounaouj's authorization for use in STUDYCLUB. The publication copy preserves the original pixels. The gallery contains genuine captures of synthetic installations. The static documentation badges are original text-only artwork. Technology names identify the tools used and their marks remain with their respective owners. The badges include no third-party logos or downloadable fonts. The logo, captures and badge artwork are outside the [scoped MIT source grant](LICENSE). The live status badge is served by GitHub Actions.

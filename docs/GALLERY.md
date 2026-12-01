@@ -6,6 +6,12 @@
 
 [Administrator](workflows/ADMINISTRATOR.md) · [Supervisor](workflows/SUPERVISOR.md) · [Student](workflows/STUDENT.md) · [Cross-role scenarios](workflows/END_TO_END.md) · [Evidence coverage](workflows/COVERAGE.md)
 
+## Populated administrator workspace
+
+[![Administrator dashboard with live synthetic club, membership, event and application totals](gallery/current/admin-workspace-populated.png)](gallery/current/admin-workspace-populated.png)
+
+A separate Playwright capture used the exact 300-file visual documentation baseline on a fresh isolated database. Independent database queries matched all five on-screen dashboard totals. The [original administrator workspace](gallery/current/admin-dashboard.png) remains in its original scenario.
+
 ## Authentication and access
 
 [![Sign-in before entering credentials](gallery/current/sign-in.png)](gallery/current/sign-in.png)

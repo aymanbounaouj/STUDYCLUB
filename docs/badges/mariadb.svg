@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="24" viewBox="0 0 81 24" role="img" aria-label="MariaDB">
+  <title>MariaDB</title>
+  <rect x="0.5" y="0.5" width="80" height="23" rx="5" fill="#176071" stroke="#75849a" stroke-opacity=".42"/>
+  <text x="40.5" y="16" fill="#fff" font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">MariaDB</text>
+</svg>

@@ -362,21 +362,61 @@
       "bytes": 5684,
       "sha256": "c2f1ced047209645afbc3cd567c3f59e08d6103876ea5fa001cc358a67e36777"
     },
-    "docs/badges/interface.svg": {
-      "bytes": 381,
-      "sha256": "1f0e4fb5397687439ab704548ce8e4cf559e6c3dedabb76afd6305db8aa19242"
+    "docs/badges/apache.svg": {
+      "bytes": 393,
+      "sha256": "658aecf524568ae9afd1fc58b5bf292a173130d3c21081f6499baf4784816b47"
+    },
+    "docs/badges/arabic-rtl.svg": {
+      "bytes": 405,
+      "sha256": "0e73faac26183e08f974c9042eedecad225a527a4a64a99c9a37193321d8c0f6"
+    },
+    "docs/badges/css3.svg": {
+      "bytes": 389,
+      "sha256": "0a13cdc2ad80e191e01ae9ff314113b1bde8fba0afe134f0da5f1cac78e1ea77"
+    },
+    "docs/badges/html5.svg": {
+      "bytes": 392,
+      "sha256": "4494f1b545320f9464a471bbbcc170d28035f0c0178c8e11200216928c9cc77a"
+    },
+    "docs/badges/javascript.svg": {
+      "bytes": 405,
+      "sha256": "40587b81828db6773648356c3bb2f97c988c6c916bce3e5a06afb9ac631f7331"
     },
     "docs/badges/license.svg": {
-      "bytes": 320,
-      "sha256": "1c0adb588ac33d41d457174667b682ed08f8293a6ca51932ad88ed6827988a37"
+      "bytes": 419,
+      "sha256": "3a0819333ccea19dad6568ae364dedbfd4ee8dca31c50af7e377fa7aa48d2b58"
     },
-    "docs/badges/runtime.svg": {
-      "bytes": 401,
-      "sha256": "5d94c88d6b69e5f5e6618aba33adcdc834fc59598b07a4ec2ae65ae2013f6ab1"
+    "docs/badges/mariadb.svg": {
+      "bytes": 398,
+      "sha256": "62052081eff4f2ed5cb4f1e69021456a2836fd085dae86fbef6e19be3c80f64c"
     },
-    "docs/badges/verification.svg": {
-      "bytes": 348,
-      "sha256": "d210395b8208950c4e9473ad771f131730e0d9d061a3c6a13de8a8ad05e932c2"
+    "docs/badges/multilingual.svg": {
+      "bytes": 414,
+      "sha256": "148144ed87387061135c08161b9e4c07d0b1a0f76deabbda6b74533be6e95757"
+    },
+    "docs/badges/php.svg": {
+      "bytes": 399,
+      "sha256": "04955b99723e909b43b2282f442a57cd58aa500c6c835085709bfcfdb788c9fc"
+    },
+    "docs/badges/phpstan.svg": {
+      "bytes": 398,
+      "sha256": "384f3ddc8e61015f5cea74eb9a9090ec7de77cc0eef2c4e2969a2c9647814b60"
+    },
+    "docs/badges/phpunit.svg": {
+      "bytes": 396,
+      "sha256": "416b28c8c454ef49969bfaa989749164ba4a43c1ced2ef67be3cab10e318a162"
+    },
+    "docs/badges/playwright.svg": {
+      "bytes": 405,
+      "sha256": "b572788af4ccf1ede4c32b62bfc61e6826badef218fbb7e422fab9a040a2f4f7"
+    },
+    "docs/badges/responsive.svg": {
+      "bytes": 407,
+      "sha256": "c7e674625e3b05ecf2ef0d35169a784f7e75ce252c4c4207720f4be249a298a4"
+    },
+    "docs/badges/self-hosted.svg": {
+      "bytes": 411,
+      "sha256": "0878c9ee22a002c03df5c848216c9eea22058515cc4e8fdae0a795132b852cfb"
     },
     "docs/CASE_STUDY.md": {
       "bytes": 2265,
@@ -565,6 +605,10 @@
     "docs/gallery/current/admin-stale-archive-refused.png": {
       "bytes": 20010,
       "sha256": "b309d409605ee2f47888a35666226774e3dfcfebe26e84ebd3bf42b8c9895138"
+    },
+    "docs/gallery/current/admin-workspace-populated.png": {
+      "bytes": 121795,
+      "sha256": "9ecb61190d0172d4811958c0509ac12410652e41015d08157e31c669bc733d96"
     },
     "docs/gallery/current/application-approve-queue.png": {
       "bytes": 80909,
@@ -823,8 +867,8 @@
       "sha256": "e4bcfe2ace3866023cdcfa5b8ed586cbd5ee11968911ffd6cd7842dae16941f7"
     },
     "docs/GALLERY.md": {
-      "bytes": 9879,
-      "sha256": "0765eb40b5e367309e792d20990c458d4b32df35a641373d327d2ed12b47003d"
+      "bytes": 10407,
+      "sha256": "632efd5749f908458713456ca73af83720f13814cac95e96f91ad3d58668ddf5"
     },
     "docs/INDEX.md": {
       "bytes": 1618,
@@ -1031,8 +1075,8 @@
       "sha256": "7872e78d6e57a35e831394eb996afd79434525e7286a4fe7c9968737897930f1"
     },
     "README.md": {
-      "bytes": 5188,
-      "sha256": "605c2b0b9c10850941f1e2633579381521491362e9233112df32781b1782ab6d"
+      "bytes": 8748,
+      "sha256": "381ee8bd58f7cc41a9362b9875d1217627142ed782ab1ba3acd9adecd3efdaa4"
     },
     "register.php": {
       "bytes": 4236,
@@ -1195,8 +1239,8 @@
       "sha256": "d92ae69f23b7b10617a8f45472d668c8571d136dc87c9ec3aa7b9fd8a16a83bf"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 1781,
-      "sha256": "31ce705654300b6a3a6a6850d721a3df221e380be1d66060151ca597daaaeffb"
+      "bytes": 1943,
+      "sha256": "e7170c3b6007450f03ab0be5decb4fc6df0ea581c795105f5a47bc07e9372b31"
     }
   }
 }

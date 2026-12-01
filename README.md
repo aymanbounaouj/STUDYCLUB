@@ -1,60 +1,127 @@
-<p align="center"><img src="assets/images/logo.png" width="116" alt="Original STUDYCLUB crest"></p>
+<p align="center"><img src="assets/images/logo.png" width="112" alt="Original STUDYCLUB crest"></p>
 
-# STUDYCLUB
+<h1 align="center">STUDYCLUB</h1>
+
+<p align="center"><strong>Educational Club Management Platform</strong></p>
+
+<p align="center">Ayman Bounaouj — Project Creator &amp; Product Owner</p>
+
+<p align="center">A self-hosted workspace for educational institutions to manage clubs, membership decisions, events and private communication.</p>
+
+<p align="center">
+  <a href="#product-showcase">Product showcase</a> ·
+  <a href="docs/workflows/END_TO_END.md">Workflows</a> ·
+  <a href="#engineering-evidence">Engineering evidence</a> ·
+  <a href="docs/INSTALL.md">Installation</a> ·
+  <a href="docs/README.fr.md">Français</a> ·
+  <a href="docs/README.ar.md">العربية</a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/php.svg" alt="PHP 8.2+" height="24">
+  <img src="docs/badges/mariadb.svg" alt="MariaDB" height="24">
+  <img src="docs/badges/javascript.svg" alt="JavaScript" height="24">
+  <img src="docs/badges/html5.svg" alt="HTML5" height="24">
+  <img src="docs/badges/css3.svg" alt="CSS3" height="24">
+  <img src="docs/badges/apache.svg" alt="Apache" height="24">
+</p>
+
+<p align="center">
+  <img src="docs/badges/phpunit.svg" alt="PHPUnit" height="24">
+  <img src="docs/badges/phpstan.svg" alt="PHPStan" height="24">
+  <img src="docs/badges/playwright.svg" alt="Playwright" height="24">
+  <a href="https://github.com/aymanbounaouj/STUDYCLUB/actions/workflows/checks.yml"><img src="https://github.com/aymanbounaouj/STUDYCLUB/actions/workflows/checks.yml/badge.svg?branch=main" alt="GitHub Actions workflow status" height="24"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/multilingual.svg" alt="Multilingual" height="24">
+  <img src="docs/badges/arabic-rtl.svg" alt="Arabic RTL" height="24">
+  <img src="docs/badges/responsive.svg" alt="Responsive" height="24">
+  <img src="docs/badges/self-hosted.svg" alt="Self-hosted" height="24">
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="MIT · scoped" height="24"></a>
+</p>
+
+<p align="center">
+  <a href="docs/gallery/current/admin-workspace-populated.png"><img src="docs/gallery/current/admin-workspace-populated.png" width="880" alt="STUDYCLUB administrator dashboard with eight clubs, nine registered members, five upcoming events, two active supervisors and four pending applications"></a>
+</p>
+
+The administrator dashboard reads current activity from the institution's database. This capture uses a populated synthetic installation. [Administrator walkthrough](docs/workflows/ADMINISTRATOR.md)
+
+## Product showcase
+
+Institutions provision their own accounts and assign supervisors to specific clubs. Students can explore clubs, follow membership decisions, and view events after signing in. All three roles can manage personal notifications and settings and participate in private messages.
+
+### Supervisor and student workspaces
+
+<p align="center">
+  <a href="docs/gallery/current/supervisor-dashboard.png"><img src="docs/gallery/current/supervisor-dashboard.png" width="370" alt="Supervisor dashboard with assigned clubs, roster counts and staff shortcuts"></a>
+  <a href="docs/gallery/current/student-dashboard.png"><img src="docs/gallery/current/student-dashboard.png" width="370" alt="Student dashboard with personal club membership, events and application history"></a>
+</p>
+
+- **Supervisor workspace** brings assigned clubs and staff actions into one view. [Supervisor walkthrough](docs/workflows/SUPERVISOR.md)
+- **Student workspace** gives students access to their own memberships, applications and club activity. [Student walkthrough](docs/workflows/STUDENT.md)
+
+### Membership decisions and event management
+
+<p align="center">
+  <a href="docs/gallery/current/application-approve-queue.png"><img src="docs/gallery/current/application-approve-queue.png" width="370" alt="Pending membership application with approve and reject controls in the assigned supervisor queue"></a>
+  <a href="docs/gallery/current/supervisor-event-edit.png"><img src="docs/gallery/current/supervisor-event-edit.png" width="370" alt="Supervisor editing an event with title, date, status and assigned-club selection"></a>
+</p>
+
+- **Application queue** lets authorized staff review a pending request in scope. [Decision sequence](docs/workflows/END_TO_END.md#3-submit-and-review-a-membership-application)
+- **Event editing** lets staff schedule events in active clubs they can manage. [Event sequence](docs/workflows/END_TO_END.md#5-manage-an-event-and-view-it-as-a-student)
+
+### Responsive layout and Arabic RTL
+
+<p align="center">
+  <a href="docs/gallery/current/supervisor-en-mobile.png"><img src="docs/gallery/current/supervisor-en-mobile.png" width="170" alt="Supervisor application queue in English at a browser-emulated mobile width"></a>
+  <a href="docs/gallery/current/student-ar-event-detail.png"><img src="docs/gallery/current/student-ar-event-detail.png" width="480" alt="Arabic right-to-left student event detail with right-side navigation and a mixed-direction event title"></a>
+</p>
+
+Navigation and forms adapt to narrow screens. Arabic uses a right-to-left layout alongside the French and English interfaces. [Interface and localization](docs/INTERFACE.md) · [Full gallery](docs/GALLERY.md)
+
+## Architecture and workflow
+
+```mermaid
+flowchart TD
+    Browser -->|HTTPS| Apache
+    Apache --> Routes["PHP routes and authorization"]
+    Routes -->|PDO| Database[("MariaDB · 10 InnoDB tables")]
+    Routes --> Views["PHP views, localization and local assets"]
+```
+
+The institution owns its configuration, accounts and database. The application checks role and resource scope, validates requests and uses CSRF protection for mutations. Sensitive administrator operations require password reauthentication. A private message stays within its participant pair. [Architecture and ERD](docs/ARCHITECTURE.md) · [Security model](SECURITY.md) · [Permission matrix](docs/PERMISSIONS_MATRIX.md)
+
+```mermaid
+flowchart TD
+    Apply["Student applies"] --> Pending["Pending"]
+    Pending --> Approved["Approved · membership recorded"]
+    Pending --> Rejected["Rejected"]
+    Pending --> Cancelled["Cancelled by applicant"]
+```
+
+Approval writes the membership and notification in the decision transaction. Departure or removal preserves the original decision and records a separate membership history. [Cross-role walkthrough](docs/workflows/END_TO_END.md)
+
+## Engineering evidence
+
+| Measure | Verified result and scope |
+|---|---|
+| Account roles and documented operations | 3 roles and 47 operations in the [coverage matrix](docs/workflows/COVERAGE.md). |
+| Visual evidence | 110 genuine screenshots in the 300-file visual baseline, plus the populated administrator capture verified separately for this presentation update. |
+| Cross-role scenarios | 8 walkthroughs covering provisioning, decisions, events, messages and lifecycle changes. |
+| Database and interface assets | 10 InnoDB tables and 43 locally hosted semantic SVG icons. |
+| Hosted tests | 164 PHPUnit tests and 2,753 assertions. PHPStan reported no errors on the qualified 300-file baseline. |
+
+The original **189-file engineering baseline** at [6b6563c](https://github.com/aymanbounaouj/STUDYCLUB/commit/6b6563cb7dcf8bb448931ea1b8602fb87c713393) passed [run 46095312787, attempt 3](https://github.com/aymanbounaouj/STUDYCLUB/actions/runs/46095312787/attempts/3). The **300-file visual documentation baseline** at [cc57d0a](https://github.com/aymanbounaouj/STUDYCLUB/commit/cc57d0a7528255b731d9a8f333c67465b7f02391) passed [run 46567819023](https://github.com/aymanbounaouj/STUDYCLUB/actions/runs/46567819023). These results apply to their linked commits. [Testing methods and scope](docs/TESTING.md)
+
+## Install and reproduce
+
+Use Apache HTTPS, PHP 8.2 or later, and a supported MariaDB installation with InnoDB and the documented UCA 14 collation. Start with an empty approved schema, apply the ordered migrations, configure scoped grants and bootstrap the first administrator through the institution-controlled CLI. [Installation](docs/INSTALL.md) · [Operations and recovery](docs/OPERATIONS.md) · [Documentation index](docs/INDEX.md)
+
+The desktop and mobile gallery uses synthetic data and browser-emulated viewport widths. Physical-device, assistive-technology and institutional acceptance remain separate. The frozen RC12 package is the private internal engineering baseline.
+
+## License and creator credit
 
 **STUDYCLUB — Created by Ayman Bounaouj**
 
-**Ayman Bounaouj — Project Creator & Product Owner**
-
-![PHP 8.2+ · Apache · MariaDB · HTML, CSS and native JavaScript](docs/badges/runtime.svg)
-![French, English and Arabic RTL · Responsive · Self-hosted](docs/badges/interface.svg)
-![PHPUnit · PHPStan · Playwright](docs/badges/verification.svg)
-[![Scoped MIT first-party grant](docs/badges/license.svg)](LICENSE)
-[![GitHub Actions workflow status](https://github.com/aymanbounaouj/STUDYCLUB/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/aymanbounaouj/STUDYCLUB/actions/workflows/checks.yml)
-
-STUDYCLUB gives a single educational institution one place to manage clubs, delegate supervision, record membership decisions, and coordinate activities. It runs on institution-controlled infrastructure and keeps the institution's identity configurable.
-
-![Administrator workspace in a synthetic STUDYCLUB installation](docs/gallery/current/admin-dashboard.png)
-
-[Interface gallery](docs/GALLERY.md) · [End-to-end walkthrough](docs/workflows/END_TO_END.md) · [Operation coverage](docs/workflows/COVERAGE.md) · [Français](docs/README.fr.md) · [العربية](docs/README.ar.md)
-
-## What each role can do
-
-| Role | Core responsibilities |
-|---|---|
-| [Institution administrator](docs/workflows/ADMINISTRATOR.md) | Provision and manage accounts, assign supervisors, manage club states, and administer membership and events. |
-| [Supervisor](docs/workflows/SUPERVISOR.md) | Review membership requests, manage events, and review and maintain rosters in assigned clubs. |
-| [Student](docs/workflows/STUDENT.md) | Explore clubs and events after signing in, submit or cancel applications, follow decisions, and leave eligible memberships. |
-
-All three roles can participate in private messages, review their own notifications, and manage their own settings. The club CSV is a scoped aggregate export for authorized staff.
-
-## One cross-role workflow
-
-An administrator provisions accounts and assigns a supervisor to a club. A student submits a membership application. The assigned supervisor can approve or reject it while the club is active. Approval creates a membership and a notification in the same transaction. Rejection records a terminal outcome without creating a membership. Archive, removal and departure preserve historical state.
-
-## Architecture and data
-
-~~~
-Browser → HTTPS / Apache → PHP routes → PDO / MariaDB
-                                 ↳ PHP views, translations and local assets
-~~~
-
-PHP routes validate signed-in identity, methods, CSRF tokens, record state and resource scope before mutations. MariaDB uses ten InnoDB tables for accounts, clubs, rosters, applications, events, messages, notifications and policy/audit records. [Request flow and ERD](docs/ARCHITECTURE.md) · [Permissions](docs/PERMISSIONS_MATRIX.md)
-
-## Security, interface and localization
-
-The installation uses institution-scoped database grants and private configuration. Account lifecycle changes can revoke older sessions, and sensitive administrator actions require password reauthentication. Private messages are limited to their participants. PHP views render French, English and Arabic with a responsive layout and locally hosted icons. Arabic uses a right-to-left document layout. [Security and reporting](SECURITY.md) · [Interface and localization](docs/INTERFACE.md)
-
-## Verification and reproducibility
-
-The qualified hosted baseline passed 164 PHPUnit tests, 2,753 assertions, PHPStan, translation coverage, and the exact 189-file and 43-icon inventory check. These figures describe the December 1, 2026 workflow at commit [6b6563c](https://github.com/aymanbounaouj/STUDYCLUB/commit/6b6563cb7dcf8bb448931ea1b8602fb87c713393). [Baseline hosted run](https://github.com/aymanbounaouj/STUDYCLUB/actions/runs/46095312787/attempts/3) · [Testing methodology](docs/TESTING.md)
-
-For a fresh installation, use Apache HTTPS, PHP 8.2 or later with PDO MySQL, mbstring and sessions, and MariaDB with InnoDB and the UCA 14 collation documented in the installation guide. Apply the baseline and migrations 001, 002, 004 and 005 to an empty approved schema, configure scoped grants, then bootstrap the first administrator through the private CLI. [Installation](docs/INSTALL.md) · [Operations and recovery](docs/OPERATIONS.md) · [Documentation index](docs/INDEX.md)
-
-## Known limits
-
-The repository is the presentation and distribution candidate derived from the frozen private RC12 package. The gallery uses synthetic records and browser-emulated widths. Institutional acceptance, physical-device and assistive-technology acceptance, and public visibility approval have separate gates. Oracle MySQL and unverified host combinations are outside the documented installation scope.
-
-## License and attribution
-
-The [scoped MIT grant](LICENSE) covers listed first-party paths. Bundled icons retain their upstream notices. The original crest, gallery captures and presentation artwork have separate terms. [Third-party notices](THIRD_PARTY_NOTICES.md)
+The [scoped MIT license](LICENSE) applies to listed first-party source and documentation. The bundled Lucide icons retain their upstream terms. The crest, screenshots and badge artwork have separate terms. [Third-party notices](THIRD_PARTY_NOTICES.md)
