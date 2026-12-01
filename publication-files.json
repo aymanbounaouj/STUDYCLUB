@@ -38,41 +38,9 @@
       "bytes": 596,
       "sha256": "3c43c19b88ee492f3a2be7c21b7c928b005fa317d2d37b02daa6b9fd6e684009"
     },
-    "CHANGELOG.md": {
-      "bytes": 915,
-      "sha256": "a633cd3c632ca55db2487d935c6ad13cbab6b507e62ea07ec025bf47e8edef5f"
-    },
-    "CODE_OF_CONDUCT.md": {
-      "bytes": 359,
-      "sha256": "a987ae9f1ff07d917dc31bf1a3bd4bba781086ab5300cecacfe616d2425611a0"
-    },
-    "CONTRIBUTING.md": {
-      "bytes": 663,
-      "sha256": "d94d9e512542b33653359ccb3f5319e0ff7bd9abff089e0775d7cffbd2c034fd"
-    },
-    "LICENSE": {
-      "bytes": 5121,
-      "sha256": "a4f5de0c01993e92abc6dd3a2a28259f6a330a671ec5dd98a7c05709b1bfdfd2"
-    },
-    "README.md": {
-      "bytes": 3765,
-      "sha256": "544b2d3fe57472b5ccd0e2c8abd60f0144fc8d651dc03f29c3f6e99cc4f46343"
-    },
-    "SECURITY.md": {
-      "bytes": 1599,
-      "sha256": "e89f96dd6346feb18052aa91f1150bfe62517ac8a74917cfb86b541e2c2a2fae"
-    },
-    "THIRD_PARTY_NOTICES.md": {
-      "bytes": 1648,
-      "sha256": "d1ff6ae4d8c0f87d4436020c6d6cc09812f8b9af132a732b8a3e3dafd33b28ed"
-    },
     "assets/css/style.css": {
       "bytes": 22559,
       "sha256": "32738cab13147e4706607b98e03cb7b9972f2bce996bc43434262785dffdbc57"
-    },
-    "assets/icons/lucide/LICENSE.txt": {
-      "bytes": 3208,
-      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
     },
     "assets/icons/lucide/archive-restore.svg": {
       "bytes": 479,
@@ -157,6 +125,10 @@
     "assets/icons/lucide/layout-dashboard.svg": {
       "bytes": 503,
       "sha256": "fc185932ada42aabb7de6c1ccdb91ea3f440aacee14a0461aaacb8b82bcc1541"
+    },
+    "assets/icons/lucide/LICENSE.txt": {
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
     },
     "assets/icons/lucide/log-in.svg": {
       "bytes": 396,
@@ -254,6 +226,14 @@
       "bytes": 7533,
       "sha256": "9ee986e5449aa439feb44808c45f1b9c63b48978db647f7eb097eb3e3b83e3b6"
     },
+    "CHANGELOG.md": {
+      "bytes": 800,
+      "sha256": "3522bdd9d0b8ec6431fb54a80e7a741d3177b0a029b9a0991829a5ba2b0cc140"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "bytes": 359,
+      "sha256": "a987ae9f1ff07d917dc31bf1a3bd4bba781086ab5300cecacfe616d2425611a0"
+    },
     "composer.json": {
       "bytes": 648,
       "sha256": "003875c21cdd1870501abec88ce48a7f3a9dedd196978485c6f830103f22e26e"
@@ -293,6 +273,10 @@
     "config/security.php": {
       "bytes": 574,
       "sha256": "1757496657d6516c11f511009c65ea30c8f22b28d63a18f85448f7249618545c"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 728,
+      "sha256": "b73cbf6d5aee48324d290f62d286978aea0c58eb5ab4f3dda6f91633c9ba2a69"
     },
     "dashboard/account-new.php": {
       "bytes": 2319,
@@ -375,80 +359,524 @@
       "sha256": "3f8db89f231556e49e31671c179a3af97ba92a34530b9c4ad148d39c4f6a2c7f"
     },
     "docs/ARCHITECTURE.md": {
-      "bytes": 3446,
-      "sha256": "7afd9d52a8276f6845d1c05dcd3a097ecb0fe8ecc44b76064a20b9a4c6ce18d7"
+      "bytes": 5684,
+      "sha256": "c2f1ced047209645afbc3cd567c3f59e08d6103876ea5fa001cc358a67e36777"
+    },
+    "docs/badges/interface.svg": {
+      "bytes": 381,
+      "sha256": "1f0e4fb5397687439ab704548ce8e4cf559e6c3dedabb76afd6305db8aa19242"
+    },
+    "docs/badges/license.svg": {
+      "bytes": 320,
+      "sha256": "1c0adb588ac33d41d457174667b682ed08f8293a6ca51932ad88ed6827988a37"
+    },
+    "docs/badges/runtime.svg": {
+      "bytes": 401,
+      "sha256": "5d94c88d6b69e5f5e6618aba33adcdc834fc59598b07a4ec2ae65ae2013f6ab1"
+    },
+    "docs/badges/verification.svg": {
+      "bytes": 348,
+      "sha256": "d210395b8208950c4e9473ad771f131730e0d9d061a3c6a13de8a8ad05e932c2"
     },
     "docs/CASE_STUDY.md": {
-      "bytes": 1976,
-      "sha256": "2db4761df40bd41597a7d65b76db674d2a5abaf2f0aea224be36144a138c918c"
+      "bytes": 2265,
+      "sha256": "af850f283f2e017a5bed6e87ba42d6951ee7ef26e5e7b9f1ce211a50bfd9a1ed"
+    },
+    "docs/gallery/current/admin-account-confirmation.png": {
+      "bytes": 107957,
+      "sha256": "da1ad8183ed40eae460d96c5405a1c8517c92abd5ad21a3c48bee8cd29f912be"
+    },
+    "docs/gallery/current/admin-account-disable.png": {
+      "bytes": 118312,
+      "sha256": "6fdbc79b8d8d51645cc835d7c0f717f8cc12dc9dd7b6c23e1c6a7545b44965d0"
+    },
+    "docs/gallery/current/admin-account-provisioned.png": {
+      "bytes": 112611,
+      "sha256": "5712bc36a6e1281d431e53dad15f1e59b4acf0d5526a167d747a4c8ca12c7d9d"
+    },
+    "docs/gallery/current/admin-account-reactivate.png": {
+      "bytes": 121475,
+      "sha256": "158b710fb3ba1d3841f634c6fbef9595253682239d637a08cbbbd05de211e734"
+    },
+    "docs/gallery/current/admin-account-revoke.png": {
+      "bytes": 124937,
+      "sha256": "839328045a6c6223ee815c4a0c82617fb3720b45eee62addec05bb45ece79247"
+    },
+    "docs/gallery/current/admin-account-role.png": {
+      "bytes": 115382,
+      "sha256": "93e3607d7e019ebc837b3b0196a4d7513cfe65e76ea3edc885a8cd17865d5c58"
+    },
+    "docs/gallery/current/admin-accounts.png": {
+      "bytes": 113729,
+      "sha256": "16dcdd823c0ba2ebceace2e17c2343242eb911d2a39356e9fa8f542cc0438343"
+    },
+    "docs/gallery/current/admin-archive-confirm.png": {
+      "bytes": 116363,
+      "sha256": "32e86140520dcae8129baff882b412484080e116f663286414f3f9c71a228d5b"
+    },
+    "docs/gallery/current/admin-club-archived.png": {
+      "bytes": 112963,
+      "sha256": "0157c51607dadf9a7facb25c975c4ba7dbd081c5df1280222dbf6839eabac856"
+    },
+    "docs/gallery/current/admin-club-assigned-form.png": {
+      "bytes": 99480,
+      "sha256": "b1c988651dd35c601ddcfb641c21f60792142076ad93d88a67b24cf549758d2a"
+    },
+    "docs/gallery/current/admin-club-assigned.png": {
+      "bytes": 111307,
+      "sha256": "14592bd613b08a4c08cd0d324963ac7848d494e3a3f4e47c8c59e4c0328174a3"
+    },
+    "docs/gallery/current/admin-club-created.png": {
+      "bytes": 118810,
+      "sha256": "0ded42b72f9630cbeae0e943587b571a48afccee6caf125439828ddce2a0ac62"
+    },
+    "docs/gallery/current/admin-club-edited.png": {
+      "bytes": 113707,
+      "sha256": "c1df6a063d09b2f5b38594d38b9f5dd0698a8ccd3f5b2c30ca49ae418c9c02b5"
+    },
+    "docs/gallery/current/admin-club-reactivated.png": {
+      "bytes": 113662,
+      "sha256": "a3a747ab37ad8b66748807ce386b6f4439e0ebd5215600f3a2215e89fd539577"
+    },
+    "docs/gallery/current/admin-club-reassigned-form.png": {
+      "bytes": 100040,
+      "sha256": "4f685df54897de1666b8a7f2374a2fd4e2dab2c715702bce82cd30224321c4c9"
+    },
+    "docs/gallery/current/admin-club-reassigned.png": {
+      "bytes": 111177,
+      "sha256": "156652d5eae0545e2f34b353bb0970c1db12235354750c30aafa43d0d1ac2fdd"
+    },
+    "docs/gallery/current/admin-clubs.png": {
+      "bytes": 109702,
+      "sha256": "c40cbc6812d6ca3e3e090f413160a65e588da938086e0e91382d263993b65582"
+    },
+    "docs/gallery/current/admin-csv-entry.png": {
+      "bytes": 115552,
+      "sha256": "fb12f84e9c32d74b91d556588c1df68425f08adf5063cca4208cbdd298b9bcc8"
+    },
+    "docs/gallery/current/admin-dashboard.png": {
+      "bytes": 109898,
+      "sha256": "5db6928e14b834444619eb710a63ffcbdde7cc78d7d36fadd0a87a92b0f40abd"
+    },
+    "docs/gallery/current/admin-duplicate-club.png": {
+      "bytes": 121520,
+      "sha256": "ec94683503b2454a05c57d4d2ea588004e9a7ad218464b64c08f5275c26f1072"
+    },
+    "docs/gallery/current/admin-en-mobile.png": {
+      "bytes": 80095,
+      "sha256": "f8e75f5c629fe196c0c3a2d85d3c645f9f19082bc7372c118ba60ca617e213f3"
+    },
+    "docs/gallery/current/admin-event-created.png": {
+      "bytes": 108779,
+      "sha256": "ff0c1337be9a83b8d9710db24b3924faf4bb730e2a6f3e80386d1389257429ab"
+    },
+    "docs/gallery/current/admin-event-edit.png": {
+      "bytes": 104139,
+      "sha256": "b56e6e41e92983c7494ac958a447124cf76026c4e21fcc014d3ad9506b7b7ba6"
+    },
+    "docs/gallery/current/admin-event-edited.png": {
+      "bytes": 85082,
+      "sha256": "3c2e5d87df2241ae562fbd21fa5fcecbf2afe05124aa5afb6dc6552496af74bc"
+    },
+    "docs/gallery/current/admin-events.png": {
+      "bytes": 99378,
+      "sha256": "154ea51ca30efb8626c59bb0fc6a31f88c902f3bc12ca6600a9f8d1523f3409d"
+    },
+    "docs/gallery/current/admin-fr-tablet.png": {
+      "bytes": 82814,
+      "sha256": "2fe1a8f1d94a22c126f5bb1ea5ae71a8c8c36133f57ae603b11364846a5b3807"
+    },
+    "docs/gallery/current/admin-last-admin.png": {
+      "bytes": 120726,
+      "sha256": "f2377d48899706bad2a4b6adbeb192b5684cef02f987172c5a4cb2dae13bc38c"
+    },
+    "docs/gallery/current/admin-member-add.png": {
+      "bytes": 92345,
+      "sha256": "7e3c516108cbab50d185041cf0342665fa97d3af81d573f63285f86b0794c17b"
+    },
+    "docs/gallery/current/admin-member-removal-confirm.png": {
+      "bytes": 107072,
+      "sha256": "56e195122d6cfd1e32da4eb551edf07d2510bdf12e1218f97d247916a70cfe60"
+    },
+    "docs/gallery/current/admin-member-removal-result.png": {
+      "bytes": 99900,
+      "sha256": "7a8b914d747d0e17b879a5f1e1d8df639c1a5114f68b18fef8f2cb33e0f33762"
+    },
+    "docs/gallery/current/admin-membership-added.png": {
+      "bytes": 101440,
+      "sha256": "ebe60fa1bc5c31779fcce1ce597812647f04c4b1145f71dc6c00683054c57c4b"
+    },
+    "docs/gallery/current/admin-message-compose.png": {
+      "bytes": 93523,
+      "sha256": "3c41b5675bf80535d66a8d5ef9e4bcfc62a9d1e10acc3e97dd88b85e386399e8"
+    },
+    "docs/gallery/current/admin-message-received.png": {
+      "bytes": 75509,
+      "sha256": "d6ad609b0ab18603a4326939ff70e0d3a27a20ce6fceff835d78f639fda33db5"
+    },
+    "docs/gallery/current/admin-message-sent.png": {
+      "bytes": 103602,
+      "sha256": "45c2b026c62d19e1fcc280edec79db1f15c9053a88399f30db0b5810dd8a11d6"
+    },
+    "docs/gallery/current/admin-mobile-navigation.png": {
+      "bytes": 68971,
+      "sha256": "b5864035e45ccce416ce1702c19f4f714c9f9543f11164af3426e6b57d87c718"
+    },
+    "docs/gallery/current/admin-nonparticipant-denied.png": {
+      "bytes": 18319,
+      "sha256": "40ab75562bd8e202a56d6742515332997f7f8ca648697ac16564eb218cc0d2aa"
+    },
+    "docs/gallery/current/admin-notification-read.png": {
+      "bytes": 75958,
+      "sha256": "8585f841074faa864476097db2991968dc0ab486b9065da2dbd42a5cf9fbcf4d"
+    },
+    "docs/gallery/current/admin-notification-received.png": {
+      "bytes": 74609,
+      "sha256": "a9b8b1e9c8180f367aadbd14b44dc3351f4ebb971374d375104bdd4a628567bd"
+    },
+    "docs/gallery/current/admin-notifications.png": {
+      "bytes": 71612,
+      "sha256": "ff95ae242de03c8832eb35697a015dc47d2844f42ba17569dcbb554b4b9953c3"
+    },
+    "docs/gallery/current/admin-profile-confirmed.png": {
+      "bytes": 92101,
+      "sha256": "225a418249715a04b004772f8f149ac8724876115b6a101016d9f983f3b93f36"
+    },
+    "docs/gallery/current/admin-provision-form.png": {
+      "bytes": 93179,
+      "sha256": "d9ff2823f6c3ad949fb0a00247a5b048d82fd76d74d865b02ba789d27cddd91b"
+    },
+    "docs/gallery/current/admin-reactivation-confirm.png": {
+      "bytes": 120384,
+      "sha256": "fdb054e28e0fcead54b91be91480c39da5a47a13ddd8b06b6bcc486e513c16b4"
+    },
+    "docs/gallery/current/admin-reauth-rejected.png": {
+      "bytes": 127177,
+      "sha256": "9fc0f4945680e9d6074dea466514048daacd1954b33d7454a69a680e82883b28"
+    },
+    "docs/gallery/current/admin-required-field.png": {
+      "bytes": 119552,
+      "sha256": "6a568502872f7d0d629fab6d7477a6ebfa2347fe41b5ad7496faccb39ea80d53"
+    },
+    "docs/gallery/current/admin-settings.png": {
+      "bytes": 91869,
+      "sha256": "5daa809933ab76ab28582df6726497b3299bf4b45dd47e6e35068a0a76fff8af"
+    },
+    "docs/gallery/current/admin-stale-archive-refused.png": {
+      "bytes": 20010,
+      "sha256": "b309d409605ee2f47888a35666226774e3dfcfebe26e84ebd3bf42b8c9895138"
+    },
+    "docs/gallery/current/application-approve-queue.png": {
+      "bytes": 80909,
+      "sha256": "2341875ce40e59eb48a6fdd2375b1d10c69929ada5ecf2fa757e11a75abb05c1"
+    },
+    "docs/gallery/current/application-cancel-queue.png": {
+      "bytes": 95874,
+      "sha256": "ff6262074d3af339f1ca6ecae66783cf960b657311d48d99953b772cef404c8b"
+    },
+    "docs/gallery/current/application-reject-queue.png": {
+      "bytes": 93395,
+      "sha256": "4b5622ca34d96e080e5aaabd794b27292b01bf3d8d3903bcd0d572a70748dfe8"
+    },
+    "docs/gallery/current/auth-invalid.png": {
+      "bytes": 50537,
+      "sha256": "ae831f2be38008eacbbabf16040e5a59c6748a49ee9ff80568261e93b0e20dbb"
+    },
+    "docs/gallery/current/auth-registration-gated.png": {
+      "bytes": 19083,
+      "sha256": "27c3cd0446e8186b89ccc36f9e0fad355614441689ac00ff8c9641e3717633c8"
+    },
+    "docs/gallery/current/landing.png": {
+      "bytes": 219067,
+      "sha256": "207295258e6e8c0a26292e09ca8387d184a1753609e67cb4079bffd081b7bba9"
+    },
+    "docs/gallery/current/sign-in.png": {
+      "bytes": 47777,
+      "sha256": "c0a38ebefca9054cb12d78cb8c096224e4cd1198ad20fb26fd39ffd1722f3db6"
+    },
+    "docs/gallery/current/signed-out.png": {
+      "bytes": 51889,
+      "sha256": "ee2f9b9a47a9bb0de206840f96b6904c1a8b62b715b9d92b2c712de6c032c81b"
+    },
+    "docs/gallery/current/student-active-membership.png": {
+      "bytes": 93038,
+      "sha256": "8ab3c7bad8822e7b91453f4628a095b14c46e020c141987078241201ba0a9143"
+    },
+    "docs/gallery/current/student-application-approved.png": {
+      "bytes": 76385,
+      "sha256": "940854a0021151cc20bc3bdf56b37d148eaef31d8470eeed010f20a97d533f4d"
+    },
+    "docs/gallery/current/student-application-cancelled.png": {
+      "bytes": 92283,
+      "sha256": "83e87a05c574f5ec549c57d2ba1293d1856b12482bda145da1baeb8cce7e669c"
+    },
+    "docs/gallery/current/student-application-pending.png": {
+      "bytes": 82821,
+      "sha256": "d6d5c2b17577285ff5593d00fe78c1372a7523645c5f2801f307b42f2da19ade"
+    },
+    "docs/gallery/current/student-application-rejected.png": {
+      "bytes": 84704,
+      "sha256": "e115ff8907cceed19a5435a0332f2f953da9a060f38fd26878546dbf24b53d0f"
+    },
+    "docs/gallery/current/student-ar-event-detail.png": {
+      "bytes": 72801,
+      "sha256": "bdd38da171d6206f3a922f9f31fdfdaaea223c9990a14ee2a9caa6e22bf9492f"
+    },
+    "docs/gallery/current/student-ar-mobile.png": {
+      "bytes": 46525,
+      "sha256": "c8d2141ee213af43949152f8a0a2f8f33605e8934b232ed0468859fee734fdb1"
+    },
+    "docs/gallery/current/student-ar-narrow.png": {
+      "bytes": 64236,
+      "sha256": "c676bfabd4f97f470e5f36854094c04c517fa2fa57eef1bff977d622ff42946e"
+    },
+    "docs/gallery/current/student-archived-cancel-available.png": {
+      "bytes": 80148,
+      "sha256": "8f7a7ad3fddbcbc1eb9ac24e757a1104c1bcdb9efb2b484bdd8e5e36cef8858f"
+    },
+    "docs/gallery/current/student-club-archived.png": {
+      "bytes": 97696,
+      "sha256": "b8f165f9e89456d90594d8740a5c75fbf6290845aba46e549e8cf59e4bf3b415"
+    },
+    "docs/gallery/current/student-club.png": {
+      "bytes": 98262,
+      "sha256": "d53dec3be22fb68f1a13d39e4bdc8a89526508f2ac69997e084aa3f15580c893"
+    },
+    "docs/gallery/current/student-clubs.png": {
+      "bytes": 84958,
+      "sha256": "9c746b0ed1c94f02f60444260105e2954ea23ff2247cc1314e2b59cd95453c31"
+    },
+    "docs/gallery/current/student-dashboard.png": {
+      "bytes": 105483,
+      "sha256": "cd391a50c0613b61fd7ae63c085e182d76c5e409381a58d5386889fb9e51d7c7"
+    },
+    "docs/gallery/current/student-event-detail.png": {
+      "bytes": 76712,
+      "sha256": "c3de25fb71dc5ca5f2d08c7d0c319963394940a38eba4edc7ff6420d2ab9d3af"
+    },
+    "docs/gallery/current/student-events.png": {
+      "bytes": 70648,
+      "sha256": "982772dfa9afe3867cfe29c262eba4be8c1ab4536c462a8003546f379bd6a1f9"
+    },
+    "docs/gallery/current/student-filtered-events.png": {
+      "bytes": 74010,
+      "sha256": "ed2a790eb03f40977fe927d4593a058854e06160f05fdaed02f229e135b3b8a3"
+    },
+    "docs/gallery/current/student-leave-confirm.png": {
+      "bytes": 98787,
+      "sha256": "daaed971ea8b2bdc0a79abe2ed6958b662639fc0d355bc83be940e7d70205df9"
+    },
+    "docs/gallery/current/student-membership-ended.png": {
+      "bytes": 97437,
+      "sha256": "d789e106293a4f4cb202264125cd3570c0a840a100290bf51926c868424764a8"
+    },
+    "docs/gallery/current/student-message-notification-read.png": {
+      "bytes": 79583,
+      "sha256": "fa2834b30c933e32585169c3f2c5e008e79211e33116f9c96d1b19231c7c3b62"
+    },
+    "docs/gallery/current/student-message-notification.png": {
+      "bytes": 78692,
+      "sha256": "07b961f1fd7a85564ce41ae91aad61d6111296f5f09805e993a2a68d2b17b048"
+    },
+    "docs/gallery/current/student-no-results.png": {
+      "bytes": 72722,
+      "sha256": "efdbaa4d684bac5ac240ab3220cdb85353363b938cec77891982187f3dc4ff8f"
+    },
+    "docs/gallery/current/student-notification-read.png": {
+      "bytes": 88953,
+      "sha256": "55fd9d778a37dbaaf778a890407aaedfdb9794ca62ac24c72637da9888ff670d"
+    },
+    "docs/gallery/current/student-notifications-empty.png": {
+      "bytes": 68733,
+      "sha256": "34d2a0c375b1df43a89272124e7b4e8fd353ffebd10b765c9bd0291a61ebc451"
+    },
+    "docs/gallery/current/student-notifications.png": {
+      "bytes": 87810,
+      "sha256": "a38044a36bacd754bcea4bdae09b6339735c7b07fdaa7f0395088e518e3705eb"
+    },
+    "docs/gallery/current/student-profile-confirmed.png": {
+      "bytes": 88619,
+      "sha256": "f83b4ef1bed4235ed7f088b70f950eef0c28775c38edec78f616c81c5585d985"
+    },
+    "docs/gallery/current/student-provisioned-sign-in.png": {
+      "bytes": 106844,
+      "sha256": "f395bdc8515ffec893e30d5d4aef1116437db1aa8e81800142f824346d7d2254"
+    },
+    "docs/gallery/current/student-settings.png": {
+      "bytes": 88531,
+      "sha256": "7cfc6933379a11b79d1a69525a4fc1b6565363ca205a4ce7e5d1632959f47504"
+    },
+    "docs/gallery/current/student-staff-denied.png": {
+      "bytes": 17673,
+      "sha256": "d581db08cb7e22139877040705ca61900f974f894bb13e993249ece5ff5ffda7"
+    },
+    "docs/gallery/current/studio-student-message-compose.png": {
+      "bytes": 94701,
+      "sha256": "d172938b8ec1f49f6563041cbeb97aa4c3f2afc36afc9f893ef1263a62a20c11"
+    },
+    "docs/gallery/current/studio-student-message-received.png": {
+      "bytes": 75020,
+      "sha256": "1a73d25515b5008f6fa1f738a688dab985e40577e3c1d025245e5478a575f263"
+    },
+    "docs/gallery/current/studio-student-message-sent.png": {
+      "bytes": 93623,
+      "sha256": "bd9aba73f86d05ff2f20d1dca46e6450015aa69583a267bfaec3338c85251c98"
+    },
+    "docs/gallery/current/supervisor-approved-roster.png": {
+      "bytes": 84124,
+      "sha256": "ee554e6f3f74003a496c4a7ee3e6c677b9732467e392756cdc725c11c1ec906f"
+    },
+    "docs/gallery/current/supervisor-archived-application.png": {
+      "bytes": 111780,
+      "sha256": "983556548711aeb58035f1a038e30febc4b90d88f77a4417b05f63d9ef44065e"
+    },
+    "docs/gallery/current/supervisor-archived-event-edit-refused.png": {
+      "bytes": 19370,
+      "sha256": "b26adab103abcf77575cc06e1d7a6dfe2ba72b60d40c9e5ef02f859d297931b7"
+    },
+    "docs/gallery/current/supervisor-club-archived.png": {
+      "bytes": 100812,
+      "sha256": "3e96da58c030e0a7fb07759bbf5aca803bd8899e00fe9b19362f82cd226d6e8e"
+    },
+    "docs/gallery/current/supervisor-club.png": {
+      "bytes": 96265,
+      "sha256": "3f83ba6a8cffb84d00a994fb478b03d11e623b9112121cee867270f370b61a2d"
+    },
+    "docs/gallery/current/supervisor-csv-entry.png": {
+      "bytes": 98604,
+      "sha256": "065aa5fe105145b8602ac586c8c764859dad6c5aee8eaca8bcf431defcd65ee7"
+    },
+    "docs/gallery/current/supervisor-dashboard.png": {
+      "bytes": 98200,
+      "sha256": "e81091236e57d2e1f0774c89e69db16baf65ff9f615a6de2cccbdb5691decea3"
+    },
+    "docs/gallery/current/supervisor-en-mobile.png": {
+      "bytes": 57268,
+      "sha256": "b6333a0252834d698dd52f27749ed8d6235eedea5362e1a12ccb4386acf2d021"
+    },
+    "docs/gallery/current/supervisor-event-created.png": {
+      "bytes": 105182,
+      "sha256": "862c24cdf26aa8d42286d7ca84ad29407f6f47b7023832dc6c5818a80e7773a4"
+    },
+    "docs/gallery/current/supervisor-event-edit.png": {
+      "bytes": 100958,
+      "sha256": "b14a3648b32d39a0ea91646f2c5e66b742f92a285cb6d898ef8fa1193052ee4c"
+    },
+    "docs/gallery/current/supervisor-event-edited.png": {
+      "bytes": 80849,
+      "sha256": "1acf7d37af4b015d00552cdc2351a977989be3206dce8cbf2d15c8e1823c25f1"
+    },
+    "docs/gallery/current/supervisor-events.png": {
+      "bytes": 100164,
+      "sha256": "f078dff2f6ad44f44e8328ff4c0c1831428769084d8a62c6820a3124810be188"
+    },
+    "docs/gallery/current/supervisor-fr-tablet.png": {
+      "bytes": 60694,
+      "sha256": "9d37d4e7d3e4273e3403f2d33bcfae533f0a6445694066d534966d518d10b65d"
+    },
+    "docs/gallery/current/supervisor-membership-history.png": {
+      "bytes": 90559,
+      "sha256": "13ed160a876b7b973b0bd4325940183f83879c9866abf5179cf01e4036d950bb"
+    },
+    "docs/gallery/current/supervisor-message-compose.png": {
+      "bytes": 100774,
+      "sha256": "cbbefb165cc46e39fd14656ba50fab179cce736b2e3cf94f00f45adb5a6f20be"
+    },
+    "docs/gallery/current/supervisor-message-received.png": {
+      "bytes": 75862,
+      "sha256": "4474b295223ec4e9d13d0f6a7056f4f001f9020fef29c19e7f2ce54f3a4d491d"
+    },
+    "docs/gallery/current/supervisor-message-sent.png": {
+      "bytes": 101258,
+      "sha256": "ffb602b003bc0539cac53267e5d836621e28bb8e2f53bafa1ae9112f8d2ad1ca"
+    },
+    "docs/gallery/current/supervisor-messages.png": {
+      "bytes": 90368,
+      "sha256": "03e516cc803121fbd828a7a570e12e29da591b54d2701f5ad189b0ff3642d9dd"
+    },
+    "docs/gallery/current/supervisor-notification-read.png": {
+      "bytes": 73238,
+      "sha256": "907e038667b3e7ca9e9bcd794e63b4b0224319475b32ba2bdb79ee7ddb4c7f2f"
+    },
+    "docs/gallery/current/supervisor-notifications.png": {
+      "bytes": 71884,
+      "sha256": "51403a9292bc06c286c1e262b5a993143e69988e77098e648b91910ea794f0e8"
+    },
+    "docs/gallery/current/supervisor-outside-roster-denied.png": {
+      "bytes": 19324,
+      "sha256": "6c82416682350a19fe2632ca1af941118768d407f3ba23253b2797a500333305"
+    },
+    "docs/gallery/current/supervisor-profile-confirmed.png": {
+      "bytes": 89484,
+      "sha256": "ee740a50b8691d8f1ffcc47d76e2c8a8caa438f94a6a8bde454241eca7790c48"
+    },
+    "docs/gallery/current/supervisor-remove-confirm.png": {
+      "bytes": 97763,
+      "sha256": "c834b304a463fad0790b09577601e670e0c3e608dd772db237b097988bdf6102"
+    },
+    "docs/gallery/current/supervisor-roster-empty.png": {
+      "bytes": 75128,
+      "sha256": "d2caf91bddcf76be4e61f683fae3aadf12bf89f8d88c4e44b55812a3e975a904"
+    },
+    "docs/gallery/current/supervisor-settings.png": {
+      "bytes": 88920,
+      "sha256": "e4bcfe2ace3866023cdcfa5b8ed586cbd5ee11968911ffd6cd7842dae16941f7"
     },
     "docs/GALLERY.md": {
-      "bytes": 1281,
-      "sha256": "3b8107f487628e3968537e1752dbb322bbdf909668d28daa6db9cd9d6a250f91"
+      "bytes": 9879,
+      "sha256": "0765eb40b5e367309e792d20990c458d4b32df35a641373d327d2ed12b47003d"
     },
     "docs/INDEX.md": {
-      "bytes": 1542,
-      "sha256": "ab8e3ad54193cc6b7306e05f8ccbd82e1475b6fab7c7079371f18455049770f3"
+      "bytes": 1618,
+      "sha256": "47effed4b15a413b7f14e8e621c5294d4bfe3d0a5580b398df29eb16c611fbe8"
     },
     "docs/INSTALL.md": {
       "bytes": 4146,
       "sha256": "d1e01a44de6fd783626de57939d3e658ef9ecb6bcdaa4045abe61a47eff08495"
     },
     "docs/INTERFACE.md": {
-      "bytes": 1005,
-      "sha256": "b89c8c393262797d4b3929698ed42f7f54d6824e2902cb88cc8566ac884ab26d"
+      "bytes": 1102,
+      "sha256": "3f9d2355b5e90282fcd9d2a44cff967ef3ac421caf13eb9ea963f395d27ca975"
     },
     "docs/OPERATIONS.md": {
       "bytes": 2712,
       "sha256": "abf2871532411e1da421992124a084e8eee76619a7cd20710eb10d0137cb499e"
     },
     "docs/PERMISSIONS_MATRIX.md": {
-      "bytes": 2249,
-      "sha256": "573e734b9ee77a54a5f81031b3472ec94317ee7d4c98f98ac7d1ec07454d9529"
+      "bytes": 2455,
+      "sha256": "a6a23ff8934484c9fbb657c53188e42aae49ff4c900c780ab7e743be61fbeea7"
     },
     "docs/README.ar.md": {
-      "bytes": 842,
-      "sha256": "086e4c5b23a71100365610116deb8d8b6b63c8440e274bda7a6473a58b115b22"
+      "bytes": 1115,
+      "sha256": "11298a0cfc6a8203fa1637ed2f5e26bab00e520eecab005551705593ab18940d"
     },
     "docs/README.fr.md": {
-      "bytes": 643,
-      "sha256": "1942d2e1d82eb2518ba822d7636d3a6b699fde0adbf7d34ccd314348dd128b6f"
+      "bytes": 879,
+      "sha256": "4929f96602b42ceb23118eaf72c0a2053999fb4aacc6c9716dd2cc16d97b9974"
     },
     "docs/TESTING.md": {
-      "bytes": 4354,
-      "sha256": "6d06b063086ece67d38b953d5fbe81a6c66cd96f8f57c2de10d0295020dfec17"
+      "bytes": 4988,
+      "sha256": "0c4f81c46a1af38273e6abcbaad708f646c7c2d311dac5a342137b629964d8bf"
     },
-    "docs/gallery/01-authentication.png": {
-      "bytes": 48844,
-      "sha256": "ec29fe60ee9f9feaf6dcdd80385fb9b1c8fe86cfc9ee4b77f25a62fc6d7e547b"
+    "docs/workflows/ADMINISTRATOR.md": {
+      "bytes": 10820,
+      "sha256": "4b4e83e5e524ed56ff7f378a8d38da83dcd62ee52a9b7a7c8b1036b2a7b3c0df"
     },
-    "docs/gallery/02-administrator.png": {
-      "bytes": 99597,
-      "sha256": "5da49f56b28351059b118cafc716a5efee8dbec736ad0cfe5f13fb7296979913"
+    "docs/workflows/COVERAGE.md": {
+      "bytes": 22747,
+      "sha256": "150dcb66f8017b7e12ef1e2898501a4335b8dc1328d7edbee3f41d96f5ccb294"
     },
-    "docs/gallery/03-supervisor.png": {
-      "bytes": 93102,
-      "sha256": "71c71db748c17bd652cd019ecb658668daa533f47bb5239fa27890baef01a134"
+    "docs/workflows/END_TO_END.md": {
+      "bytes": 5052,
+      "sha256": "a6aea3dd8c5af1e45c0a6faaf9f1388ae9f0cc55fc3488241b68b61976ab812c"
     },
-    "docs/gallery/04-student.png": {
-      "bytes": 101934,
-      "sha256": "f74ee28af21f596e8b82c09a53ab2dde761aec349a849f9138c20fbf63769d0f"
+    "docs/workflows/STUDENT.md": {
+      "bytes": 7113,
+      "sha256": "b037152309fbd9dca0fa4577532692d38ec83da082454c9bacf6914264374e53"
     },
-    "docs/gallery/05-club-management.png": {
-      "bytes": 84357,
-      "sha256": "a381eaa45363b517ac5284f8ce1d36ab8dd20121d3ca5ebcf0775c3bc0dfa43f"
-    },
-    "docs/gallery/12-arabic-rtl.png": {
-      "bytes": 91628,
-      "sha256": "0ae62792b9e12129f3344526552616830283b05d3413714856a4cefa10fc9852"
-    },
-    "docs/gallery/13-mobile-sized.png": {
-      "bytes": 29036,
-      "sha256": "7dda8535be09d3bc05abb004bd7192406fb697d3a46eef6670a40c3714b3878b"
-    },
-    "docs/gallery/14-tablet-sized.png": {
-      "bytes": 54793,
-      "sha256": "3cb0ec85499c7049eeae85e756edaaa53ac8e5fdf017fb30173d419388d146b8"
+    "docs/workflows/SUPERVISOR.md": {
+      "bytes": 7181,
+      "sha256": "f558a7c810ae010e267d9b5829e25f9498439f4d763fa60ea3bf4ff8a19da8e0"
     },
     "includes/account-lifecycle.php": {
       "bytes": 11702,
@@ -542,6 +970,10 @@
       "bytes": 2267,
       "sha256": "b76abc59f515ada4aa8b5deb388a0c7c419f4164ab8c776cfc92452bf63e5171"
     },
+    "LICENSE": {
+      "bytes": 5297,
+      "sha256": "6a7b3205f6decc83dfe8a595376e3185172f31fb264909607b5a30dd7676601a"
+    },
     "locales/ar.php": {
       "bytes": 23006,
       "sha256": "702edd2d4dc89aa6534e834c8953811e16b51b74e5add209f81439549e96bc40"
@@ -597,6 +1029,10 @@
     "playwright.config.js": {
       "bytes": 598,
       "sha256": "7872e78d6e57a35e831394eb996afd79434525e7286a4fe7c9968737897930f1"
+    },
+    "README.md": {
+      "bytes": 5188,
+      "sha256": "605c2b0b9c10850941f1e2633579381521491362e9233112df32781b1782ab6d"
     },
     "register.php": {
       "bytes": 4236,
@@ -658,6 +1094,10 @@
       "bytes": 1133,
       "sha256": "24e33c3b0e64937e0fae2ba55e07505ce9de30986418115082abcaa1f41b1250"
     },
+    "SECURITY.md": {
+      "bytes": 1599,
+      "sha256": "e89f96dd6346feb18052aa91f1150bfe62517ac8a74917cfb86b541e2c2a2fae"
+    },
     "tests/browser/account-forms.php": {
       "bytes": 1328,
       "sha256": "aa73104b989b58b85f890736853027272b1a68589936942ff7c7cf17348095e3"
@@ -697,6 +1137,10 @@
     "tests/unit/ApplicationRulesTest.php": {
       "bytes": 2651,
       "sha256": "6b666f73cccea79c77c894b09df7e310ba70e728fb2025f034958ccc4f902249"
+    },
+    "tests/unit/bootstrap.php": {
+      "bytes": 242,
+      "sha256": "914002e8ff09e5e94c42faee3a8837a05c0809dc090769674c817a14c0c1363f"
     },
     "tests/unit/DatabaseConfigurationTest.php": {
       "bytes": 1425,
@@ -750,9 +1194,9 @@
       "bytes": 2170,
       "sha256": "d92ae69f23b7b10617a8f45472d668c8571d136dc87c9ec3aa7b9fd8a16a83bf"
     },
-    "tests/unit/bootstrap.php": {
-      "bytes": 242,
-      "sha256": "914002e8ff09e5e94c42faee3a8837a05c0809dc090769674c817a14c0c1363f"
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 1781,
+      "sha256": "31ce705654300b6a3a6a6850d721a3df221e380be1d66060151ca597daaaeffb"
     }
   }
 }

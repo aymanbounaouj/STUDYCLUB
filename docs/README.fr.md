@@ -6,4 +6,6 @@ STUDYCLUB est une application auto-hébergée pour gérer les clubs, les événe
 
 [Installation](INSTALL.md) · [Droits par rôle](PERMISSIONS_MATRIX.md) · [Exploitation et restauration](OPERATIONS.md) · [Documentation](INDEX.md)
 
-Version de travail locale issue de RC12. Diffusion et validation institutionnelle en attente.
+Le dépôt GitHub présente le produit issu du paquet privé RC12. Les vérifications hébergées de la version de référence ont réussi le 1er décembre 2026. La validation institutionnelle reste distincte.
+
+[Galerie](GALLERY.md) · [Parcours par rôle](workflows/COVERAGE.md) · [Scénarios complets](workflows/END_TO_END.md)

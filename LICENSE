@@ -2,7 +2,7 @@ License scope for this repository
 
 The MIT license below covers the original STUDYCLUB application source,
 project-authored configuration, tests, tooling, and documentation in the
-128 listed paths. For mixed material, this grant covers the original
+133 listed paths. For mixed material, this grant covers the original
 first-party portions. Third-party materials retain their own terms.
 
 - .env.example
@@ -56,6 +56,11 @@ first-party portions. Third-party materials retain their own terms.
 - docs/README.ar.md
 - docs/README.fr.md
 - docs/TESTING.md
+- docs/workflows/ADMINISTRATOR.md
+- docs/workflows/COVERAGE.md
+- docs/workflows/END_TO_END.md
+- docs/workflows/STUDENT.md
+- docs/workflows/SUPERVISOR.md
 - includes/account-lifecycle.php
 - includes/account-views.php
 - includes/auth.php
@@ -135,7 +140,7 @@ first-party portions. Third-party materials retain their own terms.
 - THIRD_PARTY_NOTICES.md
 
 Bundled Lucide and Feather assets retain their upstream terms. The original
-STUDYCLUB logo and gallery artwork are outside this MIT grant. Dependency
+STUDYCLUB logo, gallery captures, and presentation badges are outside this MIT grant. Dependency
 lock metadata, generated manifests, and unlisted materials are outside this
 listed scope. See THIRD_PARTY_NOTICES.md for component details.
 

@@ -1,13 +1,11 @@
 # Changelog
 
-## Local publication draft
+## GitHub publication documentation
 
-- Derived runtime from the frozen private STUDYCLUB v1.0 RC12 archive. Publication preparation adds documentation, a portable forms-test invocation and narrowly scoped draft CI.
-- Retains the Modern Academic interface styles, local JavaScript, three languages, and 43 semantic icon assets.
-- Keeps the original logo outside the draft pending redistribution review. Public project license and attribution approval remain pending.
+- Added role walkthroughs, a route and operation coverage matrix, and genuine screenshots from a disposable synthetic installation.
+- Confirmed professional attribution, the approved crest and the scoped first-party MIT grant. Bundled Lucide notices and separate artwork terms continue to apply.
+- Recorded the December 1, 2026 hosted qualification of the original publication tree. The documentation update preserves its runtime, migrations and tests.
 
 ## Frozen RC12 engineering baseline
 
-RC12 incorporated the approved responsive interface and icon system, preserving the RC11 ten-table schema and grants. It remained a private internal candidate.
-
-The local publication candidate adds verified database target binding, a pixel-identical privacy-minimized logo, and owner-approved project attribution. Institution installations of the derivative require an explicit approved binding before use.
+RC12 incorporated the approved responsive interface and 43 local semantic icons and preserved the ten-table schema. It remains a private internal package. The GitHub derivative carries its own publication inventory and disposable database binding procedures.

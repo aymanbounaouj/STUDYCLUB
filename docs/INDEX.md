@@ -14,6 +14,6 @@
 
 The frozen RC12 ZIP belongs to the private internal release process. Its bundled permissions matrix describes an earlier activation state, and its deployment check covers six base tables. In this derivative the permissions document and ten-table health procedure provide current guidance. The deployment diagnostic remains in the tree for compatibility and has a limited scope. Development tests and draft publication records do not supply institutional approval.
 
-Future work is to complete attribution and rights review, qualify the full derivative, then obtain human acceptance and institutional operational approval on their respective tracks. New product development is outside this draft.
+The hosted publication baseline passed on December 1, 2026. Physical devices, assistive technology, institutional deployment and any change in repository visibility have separate acceptance gates.
 
-[Interface screenshots](GALLERY.md)
+[Interface screenshots](GALLERY.md) · [End-to-end workflows](workflows/END_TO_END.md) · [Operation and evidence matrix](workflows/COVERAGE.md)

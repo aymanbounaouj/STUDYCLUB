@@ -11,7 +11,7 @@ npm ci --ignore-scripts
 npm run test:e2e:list
 ```
 
-Run `composer test:unit` when the complete release inventory is present. The draft permits focused unit checks with `vendor/bin/phpunit --configuration phpunit.xml --filter '^(?:(?!ReleaseInventoryTest::testAllCurrentRuntimeSourcesAndPreparedMigrationsAreAccountedFor).)*$'`. The excluded assertion ties to all retained RC12 release paths, including original bundled documents and logo. The assertion remains intact. The workflow limits its unit scope accordingly until complete publication assets and packing policy are available.
+Run `composer test:unit` when the complete release inventory is present. The publication derivative uses focused unit checks with `vendor/bin/phpunit --configuration phpunit.xml --filter '^(?:(?!ReleaseInventoryTest::testAllCurrentRuntimeSourcesAndPreparedMigrationsAreAccountedFor).)*$'`. The excluded assertion ties to all retained RC12 release paths, including original bundled documents and logo. The assertion remains intact. The hosted workflow uses this focused unit scope. The frozen archive continues to use its own comprehensive inventory assertion.
 
 The portable account-form suite uses HTML emitted by PHP with no connected database. With an approved local browser binary, use `STUDYCLUB_BROWSER_ENGINE=edge npm run test:e2e -- tests/browser/account-forms.spec.js` or an approved Playwright engine. Set `STUDYCLUB_PHP` if PHP is outside PATH. The related historical suites depend on older fixture procedures and require separate adaptation and verification before use. Avoid any fixture with an unverified DB identity.
 
@@ -24,7 +24,9 @@ The portable account-form suite uses HTML emitted by PHP with no connected datab
 | Local icons and locale parity | Icon registry tests, file and hash inventory, translation coverage and layout smoke |
 | Operational readiness | Approved host verification, encrypted recovery, and independent sign-off |
 
-The full frozen RC12 historical qualification is separate from candidate checks and any future GitHub job. There is no remote CI run or public CI badge. Human acceptance and institutional verification remain separate.
+The [December 1, 2026 hosted baseline](https://github.com/aymanbounaouj/STUDYCLUB/actions/runs/46095312787/attempts/3) passed 164 PHPUnit tests, 2,753 assertions, PHPStan, translation coverage, and integrity validation of its 189 files and 43 icons. These counts apply to commit 6b6563cb7dcf8bb448931ea1b8602fb87c713393. Repository access controls apply to the GitHub workflow badge and logs.
+
+The [visual evidence](GALLERY.md) came from the same verified publication commit running on local HTTPS with a newly initialized ten-table disposable MariaDB schema. A browser drove the real forms and ordinary links, and targeted database reads checked saved states and relationships. The mobile and tablet widths were emulated. Frozen RC12 qualification, hosted CI, and human and institutional acceptance cover different scopes.
 
 ## Publication export integrity and fixture isolation
 

@@ -49,7 +49,7 @@ erDiagram
 |---|---|
 | users | Unique email, activation flag and session version. |
 | clubs | Nullable supervisor, archive timestamp, lifecycle version, indexed generated name normalization. |
-| membres | Unique user/club pair; termination timestamp preserves history. |
+| membres | Unique user/club pair. Termination timestamp preserves history. |
 | evenements | Club association and date. |
 | messages | Required sender and recipient. |
 | notifications | User association and read state. |
@@ -59,3 +59,37 @@ erDiagram
 | club_membership_audit | Club and actor history, plus unique recorded membership termination. |
 
 Migration 005 canonicalizes whitespace in a generated column and compares names with a case-insensitive, accent-sensitive collation. The unique index protects both creation and renaming under concurrency. Conflicting historical rows require an explicit non-destructive review. Archive and membership termination use audited state changes. Reactivation preserves earlier decisions and membership history. Bootstrap, privileges and self-hosting keep institutional control with the institution.
+
+## Application and club states
+
+```mermaid
+stateDiagram-v2
+  [*] --> Pending: student applies
+  Pending --> Approved: authorized staff approves
+  Pending --> Rejected: authorized staff rejects
+  Pending --> Cancelled: applicant cancels
+  Approved --> [*]
+  Rejected --> [*]
+  Cancelled --> [*]
+```
+
+Approval inserts the active membership as part of the decision transaction. Leaving or removing a member sets an end time and adds a lifecycle audit row. The prior application state remains unchanged. Archive and reactivation update the club state and lifecycle version, and each transition writes an audit row. A reactivated club retains its history.
+
+```mermaid
+stateDiagram-v2
+  [*] --> Active: administrator creates club
+  Active --> Archived: administrator archives
+  Archived --> Active: administrator reactivates
+```
+
+## Transaction and index boundaries
+
+| Area | Implementation boundary |
+|---|---|
+| Account changes | The singleton account policy row serializes administrator invariants. The transaction rechecks the acting account and target version, updates the target and records the audit. |
+| Club naming and lifecycle | The unique generated normalized-name key guards concurrent create and rename. Archive, reactivation and membership-ending writes lock the club and validate current actor and resource state. |
+| Applications and memberships | Unique user/club pairs prevent duplicate applications and memberships. Decisions lock pending rows. Approval inserts membership and notification within that transaction. The active-roster index starts with club and ends with membership ID. |
+| Messages and notifications | Message sending locks both users in a stable order and records the message and recipient notification in one transaction. Message access follows participant scope. Notification reads and updates follow owner scope. |
+| Deployment | The baseline and ordered migrations build a ten-table MariaDB schema. The runtime account uses narrower grants than the schema operator. The application checks target binding before connecting and verifies the connected identity. |
+
+[Source and screenshot coverage](workflows/COVERAGE.md) · [Permissions](PERMISSIONS_MATRIX.md) · [Deployment and recovery](OPERATIONS.md)
